@@ -1,20 +1,20 @@
 {
   "stable": {
-    "version": "1.0.216",
-    "versionCode": 693,
-    "apkUrl": "https://github.com/lalaladsy/Y-Player-Pro-Releases/releases/download/v1.0.216/Y-PLAYER-Pro-1.0.216.apk",
-    "sha256": "823196d8d8fdc055d0c6b0173d5819fe0afe209b36c1a58272841b3219e13164",
-    "notes": "· 与主线 1.0.216 同步\n  设置页改成五个入口（外观 / 播放与网络 / 数据与同步 / 关于 等），\n  点进去才是具体设置，每页顶部有返回箭头。\n\n· 内置三款字体\n  得意黑 / 霞鹜文楷 / 霞鹜文楷等宽，设置里直接能选；\n  导入字体时可以自己起名字。\n\n· 更新通道独立\n  与正式版、共存版分开，互不影响。",
+    "version": "1.0.217",
+    "versionCode": 694,
+    "apkUrl": "https://github.com/lalaladsy/Y-Player-Pro-Releases/releases/download/v1.0.217/Y-PLAYER-Pro-1.0.217.apk",
+    "sha256": "8314bdf5cf008aa6a8f96b4e63aaa1a6febf77199d94dca2bd583fad3f8f94bf",
+    "notes": "· 与主线 1.0.217 同步\n  设置页五个入口、内置三款字体（得意黑 / 霞鹜文楷 / 霞鹜文楷等宽），\n  导入字体可以自己起名字。\n\n· 长按设置标题可切换部分入口的显示状态",
     "editions": [
       {
         "id": "pro",
         "name": "Pro",
         "packageName": "com.YellowGoose.YPlayer.Pro",
-        "apkUrl": "https://github.com/lalaladsy/Y-Player-Pro-Releases/releases/download/v1.0.216/Y-PLAYER-Pro-1.0.216.apk",
-        "version": "1.0.216",
-        "versionCode": 693,
-        "sha256": "823196d8d8fdc055d0c6b0173d5819fe0afe209b36c1a58272841b3219e13164",
-        "notes": "· 与主线 1.0.216 同步\n  设置页改成五个入口（外观 / 播放与网络 / 数据与同步 / 关于 等），\n  点进去才是具体设置，每页顶部有返回箭头。\n\n· 内置三款字体\n  得意黑 / 霞鹜文楷 / 霞鹜文楷等宽，设置里直接能选；\n  导入字体时可以自己起名字。\n\n· 更新通道独立\n  与正式版、共存版分开，互不影响。"
+        "version": "1.0.217",
+        "versionCode": 694,
+        "sha256": "8314bdf5cf008aa6a8f96b4e63aaa1a6febf77199d94dca2bd583fad3f8f94bf",
+        "notes": "· 与主线 1.0.217 同步\n  设置页五个入口、内置三款字体（得意黑 / 霞鹜文楷 / 霞鹜文楷等宽），\n  导入字体可以自己起名字。\n\n· 长按设置标题可切换部分入口的显示状态",
+        "apkUrl": "https://github.com/lalaladsy/Y-Player-Pro-Releases/releases/download/v1.0.217/Y-PLAYER-Pro-1.0.217.apk"
       }
     ]
   }
